@@ -1,0 +1,18 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <AssemblyName>AuroraUnlimitedOffline.Core</AssemblyName>
+    <RootNamespace>AuroraUnlimitedOffline.Core</RootNamespace>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="../Aurora.Panels/*.cs" />
+    <EmbeddedResource Include="Words.tsv" LogicalName="Aurora.Words" />
+    <Reference Include="GamesByMalcs.Melvor2">
+      <HintPath>$(Melvor2ManagedDir)\GamesByMalcs.Melvor2.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="GodotSharp">
+      <HintPath>$(Melvor2ManagedDir)\GodotSharp.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+  </ItemGroup>
+</Project>
