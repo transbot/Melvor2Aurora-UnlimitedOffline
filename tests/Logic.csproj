@@ -1,0 +1,13 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <GenerateDependencyFile>true</GenerateDependencyFile>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="../src/AuroraUnlimitedOffline.Core/Plan.cs" />
+    <Compile Include="../src/AuroraUnlimitedOffline.Core/Storage.cs" />
+    <Compile Include="../src/AuroraUnlimitedOffline.Core/ClockText.cs" />
+    <Compile Include="../src/Aurora.Panels/Words.cs" />
+    <EmbeddedResource Include="../src/AuroraUnlimitedOffline.Core/Words.tsv" LogicalName="Aurora.Words" />
+  </ItemGroup>
+</Project>
